@@ -1,0 +1,178 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="BIR2307View" targetNamespace="http://tempuri.org/BIR2307View.xsd" xmlns:mstns="http://tempuri.org/BIR2307View.xsd" xmlns="http://tempuri.org/BIR2307View.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="MySettings" AppSettingsPropertyName="LocalizationReportConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="LocalizationReportConnectionString (MySettings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.LocalizaitonReports.My.MySettings.GlobalReference.Default.LocalizationReportConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="IISILOC_2307TableAdapter" GeneratorDataComponentClassName="IISILOC_2307TableAdapter" Name="IISILOC_2307" UserDataComponentName="IISILOC_2307TableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="LocalizationReportConnectionString (MySettings)" DbObjectName="TWO.dbo.IISILOC_2307" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT EWTATCDESC, EWTATCCODE, TaxBase, TaxBase1, TaxBase2, TaxBase3, EWTPRCNT, EWT, DOCDATE, VCHRNMBR, DOCTYPE, DOCNUMBR, VENDORID, VENDNAME, VENDTIN, FULLADD, ZIPCODE, FirstDay_Month, LastDay_Month, FirstDay_Quarter, LastDay_Quarter, Transaction_Date, AppliedPaymentNo FROM dbo.IISILOC_2307</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="EWTATCDESC" DataSetColumn="EWTATCDESC" />
+              <Mapping SourceColumn="EWTATCCODE" DataSetColumn="EWTATCCODE" />
+              <Mapping SourceColumn="TaxBase" DataSetColumn="TaxBase" />
+              <Mapping SourceColumn="TaxBase1" DataSetColumn="TaxBase1" />
+              <Mapping SourceColumn="TaxBase2" DataSetColumn="TaxBase2" />
+              <Mapping SourceColumn="TaxBase3" DataSetColumn="TaxBase3" />
+              <Mapping SourceColumn="EWTPRCNT" DataSetColumn="EWTPRCNT" />
+              <Mapping SourceColumn="EWT" DataSetColumn="EWT" />
+              <Mapping SourceColumn="DOCDATE" DataSetColumn="DOCDATE" />
+              <Mapping SourceColumn="VCHRNMBR" DataSetColumn="VCHRNMBR" />
+              <Mapping SourceColumn="DOCTYPE" DataSetColumn="DOCTYPE" />
+              <Mapping SourceColumn="DOCNUMBR" DataSetColumn="DOCNUMBR" />
+              <Mapping SourceColumn="VENDORID" DataSetColumn="VENDORID" />
+              <Mapping SourceColumn="VENDNAME" DataSetColumn="VENDNAME" />
+              <Mapping SourceColumn="VENDTIN" DataSetColumn="VENDTIN" />
+              <Mapping SourceColumn="FULLADD" DataSetColumn="FULLADD" />
+              <Mapping SourceColumn="ZIPCODE" DataSetColumn="ZIPCODE" />
+              <Mapping SourceColumn="FirstDay_Month" DataSetColumn="FirstDay_Month" />
+              <Mapping SourceColumn="LastDay_Month" DataSetColumn="LastDay_Month" />
+              <Mapping SourceColumn="FirstDay_Quarter" DataSetColumn="FirstDay_Quarter" />
+              <Mapping SourceColumn="LastDay_Quarter" DataSetColumn="LastDay_Quarter" />
+              <Mapping SourceColumn="Transaction_Date" DataSetColumn="Transaction_Date" />
+              <Mapping SourceColumn="AppliedPaymentNo" DataSetColumn="AppliedPaymentNo" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="BIR2307View" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="BIR2307View" msprop:Generator_UserDSName="BIR2307View">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="IISILOC_2307" msprop:Generator_TableClassName="IISILOC_2307DataTable" msprop:Generator_TableVarName="tableIISILOC_2307" msprop:Generator_TablePropName="IISILOC_2307" msprop:Generator_RowDeletingName="IISILOC_2307RowDeleting" msprop:Generator_RowChangingName="IISILOC_2307RowChanging" msprop:Generator_RowEvHandlerName="IISILOC_2307RowChangeEventHandler" msprop:Generator_RowDeletedName="IISILOC_2307RowDeleted" msprop:Generator_UserTableName="IISILOC_2307" msprop:Generator_RowChangedName="IISILOC_2307RowChanged" msprop:Generator_RowEvArgName="IISILOC_2307RowChangeEvent" msprop:Generator_RowClassName="IISILOC_2307Row">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="EWTATCDESC" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnEWTATCDESC" msprop:Generator_ColumnPropNameInRow="EWTATCDESC" msprop:Generator_ColumnPropNameInTable="EWTATCDESCColumn" msprop:Generator_UserColumnName="EWTATCDESC" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="101" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="EWTATCCODE" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnEWTATCCODE" msprop:Generator_ColumnPropNameInRow="EWTATCCODE" msprop:Generator_ColumnPropNameInTable="EWTATCCODEColumn" msprop:Generator_UserColumnName="EWTATCCODE" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="15" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TaxBase" msprop:Generator_ColumnVarNameInTable="columnTaxBase" msprop:Generator_ColumnPropNameInRow="TaxBase" msprop:Generator_ColumnPropNameInTable="TaxBaseColumn" msprop:Generator_UserColumnName="TaxBase" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TaxBase1" msprop:Generator_ColumnVarNameInTable="columnTaxBase1" msprop:Generator_ColumnPropNameInRow="TaxBase1" msprop:Generator_ColumnPropNameInTable="TaxBase1Column" msprop:Generator_UserColumnName="TaxBase1" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TaxBase2" msprop:Generator_ColumnVarNameInTable="columnTaxBase2" msprop:Generator_ColumnPropNameInRow="TaxBase2" msprop:Generator_ColumnPropNameInTable="TaxBase2Column" msprop:Generator_UserColumnName="TaxBase2" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TaxBase3" msprop:Generator_ColumnVarNameInTable="columnTaxBase3" msprop:Generator_ColumnPropNameInRow="TaxBase3" msprop:Generator_ColumnPropNameInTable="TaxBase3Column" msprop:Generator_UserColumnName="TaxBase3" type="xs:decimal" minOccurs="0" />
+              <xs:element name="EWTPRCNT" msprop:Generator_ColumnVarNameInTable="columnEWTPRCNT" msprop:Generator_ColumnPropNameInRow="EWTPRCNT" msprop:Generator_ColumnPropNameInTable="EWTPRCNTColumn" msprop:Generator_UserColumnName="EWTPRCNT" type="xs:decimal" minOccurs="0" />
+              <xs:element name="EWT" msprop:Generator_ColumnVarNameInTable="columnEWT" msprop:Generator_ColumnPropNameInRow="EWT" msprop:Generator_ColumnPropNameInTable="EWTColumn" msprop:Generator_UserColumnName="EWT" type="xs:decimal" minOccurs="0" />
+              <xs:element name="DOCDATE" msprop:Generator_ColumnVarNameInTable="columnDOCDATE" msprop:Generator_ColumnPropNameInRow="DOCDATE" msprop:Generator_ColumnPropNameInTable="DOCDATEColumn" msprop:Generator_UserColumnName="DOCDATE" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="VCHRNMBR" msprop:Generator_ColumnVarNameInTable="columnVCHRNMBR" msprop:Generator_ColumnPropNameInRow="VCHRNMBR" msprop:Generator_ColumnPropNameInTable="VCHRNMBRColumn" msprop:Generator_UserColumnName="VCHRNMBR" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="21" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DOCTYPE" msprop:Generator_ColumnVarNameInTable="columnDOCTYPE" msprop:Generator_ColumnPropNameInRow="DOCTYPE" msprop:Generator_ColumnPropNameInTable="DOCTYPEColumn" msprop:Generator_UserColumnName="DOCTYPE" type="xs:short" minOccurs="0" />
+              <xs:element name="DOCNUMBR" msprop:Generator_ColumnVarNameInTable="columnDOCNUMBR" msprop:Generator_ColumnPropNameInRow="DOCNUMBR" msprop:Generator_ColumnPropNameInTable="DOCNUMBRColumn" msprop:Generator_UserColumnName="DOCNUMBR" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="21" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="VENDORID" msprop:Generator_ColumnVarNameInTable="columnVENDORID" msprop:Generator_ColumnPropNameInRow="VENDORID" msprop:Generator_ColumnPropNameInTable="VENDORIDColumn" msprop:Generator_UserColumnName="VENDORID" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="15" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="VENDNAME" msprop:Generator_ColumnVarNameInTable="columnVENDNAME" msprop:Generator_ColumnPropNameInRow="VENDNAME" msprop:Generator_ColumnPropNameInTable="VENDNAMEColumn" msprop:Generator_UserColumnName="VENDNAME" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="65" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="VENDTIN" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnVENDTIN" msprop:Generator_ColumnPropNameInRow="VENDTIN" msprop:Generator_ColumnPropNameInTable="VENDTINColumn" msprop:Generator_UserColumnName="VENDTIN" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="8000" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FULLADD" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnFULLADD" msprop:Generator_ColumnPropNameInRow="FULLADD" msprop:Generator_ColumnPropNameInTable="FULLADDColumn" msprop:Generator_UserColumnName="FULLADD" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="183" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ZIPCODE" msprop:Generator_ColumnVarNameInTable="columnZIPCODE" msprop:Generator_ColumnPropNameInRow="ZIPCODE" msprop:Generator_ColumnPropNameInTable="ZIPCODEColumn" msprop:Generator_UserColumnName="ZIPCODE" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="11" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FirstDay_Month" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnFirstDay_Month" msprop:Generator_ColumnPropNameInRow="FirstDay_Month" msprop:Generator_ColumnPropNameInTable="FirstDay_MonthColumn" msprop:Generator_UserColumnName="FirstDay_Month" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="4000" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="LastDay_Month" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnLastDay_Month" msprop:Generator_ColumnPropNameInRow="LastDay_Month" msprop:Generator_ColumnPropNameInTable="LastDay_MonthColumn" msprop:Generator_UserColumnName="LastDay_Month" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="4000" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FirstDay_Quarter" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnFirstDay_Quarter" msprop:Generator_ColumnPropNameInRow="FirstDay_Quarter" msprop:Generator_ColumnPropNameInTable="FirstDay_QuarterColumn" msprop:Generator_UserColumnName="FirstDay_Quarter" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="4000" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="LastDay_Quarter" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnLastDay_Quarter" msprop:Generator_ColumnPropNameInRow="LastDay_Quarter" msprop:Generator_ColumnPropNameInTable="LastDay_QuarterColumn" msprop:Generator_UserColumnName="LastDay_Quarter" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="4000" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Transaction_Date" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnTransaction_Date" msprop:Generator_ColumnPropNameInRow="Transaction_Date" msprop:Generator_ColumnPropNameInTable="Transaction_DateColumn" msprop:Generator_UserColumnName="Transaction_Date" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="4000" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AppliedPaymentNo" msprop:Generator_ColumnVarNameInTable="columnAppliedPaymentNo" msprop:Generator_ColumnPropNameInRow="AppliedPaymentNo" msprop:Generator_ColumnPropNameInTable="AppliedPaymentNoColumn" msprop:Generator_UserColumnName="AppliedPaymentNo">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="21" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

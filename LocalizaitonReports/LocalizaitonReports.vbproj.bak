@@ -1,0 +1,482 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{4032B72C-D585-4606-9F4F-D76D153A87D0}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>LocalizaitonReports.My.MyApplication</StartupObject>
+    <RootNamespace>LocalizaitonReports</RootNamespace>
+    <AssemblyName>LocalizaitonReports</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>LocalizaitonReports.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>LocalizaitonReports.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="DevExpress.Data.v18.1, Version=18.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.Data.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Dialogs.v18.1.Core">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.Dialogs.v18.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Images.v18.1, Version=18.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.Images.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Office.v18.1.Core">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.Office.v18.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Pdf.v18.1.Core">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.Pdf.v18.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Printing.v18.1.Core, Version=18.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.Printing.v18.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.RichEdit.v18.1.Core">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.RichEdit.v18.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Sparkline.v18.1.Core, Version=18.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.Sparkline.v18.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v18.1, Version=18.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.Utils.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraBars.v18.1, Version=18.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.XtraBars.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraDialogs.v18.1, Version=18.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.XtraDialogs.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v18.1, Version=18.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.XtraEditors.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraGrid.v18.1, Version=18.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.XtraGrid.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraLayout.v18.1, Version=18.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.XtraLayout.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraNavBar.v18.1, Version=18.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.XtraNavBar.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v18.1, Version=18.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.XtraPrinting.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraTreeList.v18.1, Version=18.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\DevExpress.XtraTreeList.v18.1.dll</HintPath>
+    </Reference>
+    <Reference Include="LocalizaitonReports, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\Infosoft Inc\Philippine Taxation Reports\LocalizaitonReports.exe</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=11.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=11.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Remoting" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Input.Manipulations" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="UIAutomationClient" />
+    <Reference Include="UIAutomationProvider" />
+    <Reference Include="UIAutomationTypes" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="2307\BIR2307.Designer.vb">
+      <DependentUpon>BIR2307.vb</DependentUpon>
+    </Compile>
+    <Compile Include="2307\BIR2307.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Access Maintenance List.Designer.vb">
+      <DependentUpon>Access Maintenance List.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Access Maintenance List.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Access Maintenance.Designer.vb">
+      <DependentUpon>Access Maintenance.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Access Maintenance.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\User Maintenance.Designer.vb">
+      <DependentUpon>User Maintenance.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\User Maintenance.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="2307\BIR2307View.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BIR2307View.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Vendor Importation.Designer.vb">
+      <DependentUpon>Vendor Importation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Vendor Importation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Vendor List.Designer.vb">
+      <DependentUpon>Vendor List.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Vendor List.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Vendor.Designer.vb">
+      <DependentUpon>Vendor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Vendor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Books of Accounts\BOA_GeneralLedger.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BOA_GeneralLedger.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Books of Accounts\BOA_GeneralJournal.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BOA_GeneralJournal.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Books of Accounts\BOA_CashDisbursement.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BOA_CashDisbursement.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Books of Accounts\BOA_CashReceipt.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BOA_CashReceipt.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Books of Accounts\BOA_PurchaseJournal.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BOA_PurchaseJournal.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Books of Accounts\BOA_SalesJournal.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BOA_SalesJournal.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Books of Accounts\Books of Accounts.Designer.vb">
+      <DependentUpon>Books of Accounts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Books of Accounts\Books of Accounts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Class\clsDataAccess.vb" />
+    <Compile Include="Class\ExcelDataBaseHelper.vb" />
+    <Compile Include="Class\MainModule.vb" />
+    <Compile Include="Homepage\Login.Designer.vb">
+      <DependentUpon>Login.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Homepage\Login.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Homepage\Report Viewer.Designer.vb">
+      <DependentUpon>Report Viewer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Homepage\Report Viewer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Class\LocalizationClass.vb" />
+    <Compile Include="Homepage\Hompage.Designer.vb">
+      <DependentUpon>Hompage.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Homepage\Hompage.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MAP\MAP_Annually.Designer.vb">
+      <DependentUpon>MAP_Annually.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MAP\MAP_Annually.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MAP\MAP_Quarter.Designer.vb">
+      <DependentUpon>MAP_Quarter.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MAP\MAP_Quarter.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MAP\MAP_Semi Annual.Designer.vb">
+      <DependentUpon>MAP_Semi Annual.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MAP\MAP_Semi Annual.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Philippine Taxation Setup\Philppine Taxation Setup.Designer.vb">
+      <DependentUpon>Philppine Taxation Setup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Philippine Taxation Setup\Philppine Taxation Setup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VAT Relief\VAT Relief Main.Designer.vb">
+      <DependentUpon>VAT Relief Main.vb</DependentUpon>
+    </Compile>
+    <Compile Include="VAT Relief\VAT Relief Main.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Homepage\WaitForm1.Designer.vb">
+      <DependentUpon>WaitForm1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Homepage\WaitForm1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="2307\BIR2307.rdlc">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2307\BIR2307.resx">
+      <DependentUpon>BIR2307.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Access Maintenance List.resx">
+      <DependentUpon>Access Maintenance List.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Access Maintenance.resx">
+      <DependentUpon>Access Maintenance.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\User Maintenance.resx">
+      <DependentUpon>User Maintenance.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Vendor Importation.resx">
+      <DependentUpon>Vendor Importation.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Vendor List.resx">
+      <DependentUpon>Vendor List.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Vendor.resx">
+      <DependentUpon>Vendor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Books of Accounts\Books of Accounts.resx">
+      <DependentUpon>Books of Accounts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Books of Accounts\CashDisbursementJournal.rdlc" />
+    <EmbeddedResource Include="Books of Accounts\CashReceiptJournal.rdlc" />
+    <EmbeddedResource Include="Books of Accounts\GeneralJournal.rdlc" />
+    <EmbeddedResource Include="Books of Accounts\GeneralLedger.rdlc" />
+    <EmbeddedResource Include="Books of Accounts\PurchaseJournal.rdlc">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Books of Accounts\SalesJournal.rdlc" />
+    <EmbeddedResource Include="Homepage\Hompage.resx">
+      <DependentUpon>Hompage.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Homepage\Login.resx">
+      <DependentUpon>Login.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Homepage\Report Viewer.resx">
+      <DependentUpon>Report Viewer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MAP\MAP_Annually.resx">
+      <DependentUpon>MAP_Annually.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MAP\MAP_Quarter.resx">
+      <DependentUpon>MAP_Quarter.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MAP\MAP_Semi Annual.resx">
+      <DependentUpon>MAP_Semi Annual.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Philippine Taxation Setup\Philppine Taxation Setup.resx">
+      <DependentUpon>Philppine Taxation Setup.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VAT Relief\VAT Relief Main.resx">
+      <DependentUpon>VAT Relief Main.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Homepage\WaitForm1.resx">
+      <DependentUpon>WaitForm1.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="2307\BIR2307View.xsc">
+      <DependentUpon>BIR2307View.xsd</DependentUpon>
+    </None>
+    <None Include="2307\BIR2307View.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BIR2307View.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="2307\BIR2307View.xss">
+      <DependentUpon>BIR2307View.xsd</DependentUpon>
+    </None>
+    <None Include="Books of Accounts\BOA_GeneralLedger.xsc">
+      <DependentUpon>BOA_GeneralLedger.xsd</DependentUpon>
+    </None>
+    <None Include="Books of Accounts\BOA_GeneralLedger.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BOA_GeneralLedger.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Books of Accounts\BOA_GeneralLedger.xss">
+      <DependentUpon>BOA_GeneralLedger.xsd</DependentUpon>
+    </None>
+    <None Include="Books of Accounts\BOA_GeneralJournal.xsc">
+      <DependentUpon>BOA_GeneralJournal.xsd</DependentUpon>
+    </None>
+    <None Include="Books of Accounts\BOA_GeneralJournal.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BOA_GeneralJournal.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Books of Accounts\BOA_GeneralJournal.xss">
+      <DependentUpon>BOA_GeneralJournal.xsd</DependentUpon>
+    </None>
+    <None Include="Books of Accounts\BOA_CashDisbursement.xsc">
+      <DependentUpon>BOA_CashDisbursement.xsd</DependentUpon>
+    </None>
+    <None Include="Books of Accounts\BOA_CashDisbursement.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BOA_CashDisbursement.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Books of Accounts\BOA_CashDisbursement.xss">
+      <DependentUpon>BOA_CashDisbursement.xsd</DependentUpon>
+    </None>
+    <None Include="Books of Accounts\BOA_CashReceipt.xsc">
+      <DependentUpon>BOA_CashReceipt.xsd</DependentUpon>
+    </None>
+    <None Include="Books of Accounts\BOA_CashReceipt.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BOA_CashReceipt.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Books of Accounts\BOA_CashReceipt.xss">
+      <DependentUpon>BOA_CashReceipt.xsd</DependentUpon>
+    </None>
+    <None Include="Books of Accounts\BOA_PurchaseJournal.xsc">
+      <DependentUpon>BOA_PurchaseJournal.xsd</DependentUpon>
+    </None>
+    <None Include="Books of Accounts\BOA_PurchaseJournal.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BOA_PurchaseJournal.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Books of Accounts\BOA_PurchaseJournal.xss">
+      <DependentUpon>BOA_PurchaseJournal.xsd</DependentUpon>
+    </None>
+    <None Include="Books of Accounts\BOA_SalesJournal.xsc">
+      <DependentUpon>BOA_SalesJournal.xsd</DependentUpon>
+    </None>
+    <None Include="Books of Accounts\BOA_SalesJournal.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BOA_SalesJournal.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Books of Accounts\BOA_SalesJournal.xss">
+      <DependentUpon>BOA_SalesJournal.xsd</DependentUpon>
+    </None>
+    <None Include="ClassDiagram1.cd" />
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
